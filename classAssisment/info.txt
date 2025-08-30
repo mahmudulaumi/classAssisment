@@ -1,0 +1,4 @@
+fist you needed to create a database using xampp
+then create the database using lms.sql
+
+then use the url -> http://localhost/classAssisment
